@@ -30,7 +30,7 @@ object KtorClient {
                 accept(ContentType.Application.Json)
                 headers.apply {
                     append(HttpHeaders.UserAgent, requirements.userAgent)
-                    append(HttpHeaders.AcceptLanguage, requirements.language.title)
+                    append(HttpHeaders.AcceptLanguage, requirements.getAcceptLanguage().title)
                     append(HttpHeaders.Authorization, requirements.getUserToken?.invoke().orEmpty())
                 }
 

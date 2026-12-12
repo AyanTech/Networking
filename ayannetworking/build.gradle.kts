@@ -54,7 +54,7 @@ publishing {
         register<MavenPublication>("release") {
             groupId = "com.ayantech.networking"
             artifactId = "ayan-networking"
-            version = "2.0.7"
+            version = libs.versions.networking.get()
 
             afterEvaluate {
                 from(components["release"])

@@ -16,6 +16,10 @@ class AyanApi private constructor(private val requirements: AyanApiRequirements)
         APICall(requirements)
     }
 
+    fun updateAcceptLanguage(language: Language) {
+        requirements.updateAcceptLanguage(language)
+    }
+
     suspend inline fun <reified Body, reified Response> post(
         body: Body,
         endPoint: String,
